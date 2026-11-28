@@ -1,0 +1,998 @@
+{
+  "Camera": {
+    "InterpolationFinished": {
+      "Description": "Fired when the Camera has finished interpolating usingInterpolate()."
+    }
+  },
+  "AudioDistortion": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioDistortion via a Wire."
+    }
+  },
+  "UnreliableRemoteEvent": {
+    "OnClientEvent": {
+      "Description": "Fires from a LocalScript when either FireClient() or FireAllClients() is called on the same UnreliableRemoteEvent instance from a Script, although this firing is not guaranteed even if one of the above methods are called. This can occur due to packet loss or to maintain optimal engine performance."
+    },
+    "OnServerEvent": {
+      "Description": "Fires from a Script when FireServer() is called on the same UnreliableRemoteEvent instance from a LocalScript, although this firing is not guaranteed even if the above methods is called. This can occur due to packet loss or to maintain optimal engine performance."
+    }
+  },
+  "AudioStreamReader": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioStreamReader via a Wire."
+    }
+  },
+  "AudioFader": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioFader via a Wire."
+    }
+  },
+  "NetworkClient": {
+    "ConnectionFailed": {
+      "Description": "Fired if the client fails to connect to the server."
+    }
+  },
+  "ChangeHistoryService": {
+    "OnRecordingFinished": {
+      "Description": "Fired when the user completes an action. Parameters come from TryBeginRecording() and FinishRecording()."
+    },
+    "OnRecordingStarted": {
+      "Description": "Fired when the user begins an action. Parameters come from TryBeginRecording()."
+    }
+  },
+  "ImageButton": {
+    "IsLoaded": {
+      "Description": "Indicates whether the Image has finished loading from the Roblox website."
+    }
+  },
+  "AudioGate": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioGate via a Wire."
+    }
+  },
+  "CFrameValue": {
+    "Changed": {
+      "Description": "Fired whenever the CFrameValue.Value of the CFrameValue is changed."
+    }
+  },
+  "ChatInputBarConfiguration": {
+    "IsFocused": {
+      "Description": "Whether the default chat input bar is focused or not."
+    }
+  },
+  "BasePart": {
+    "BackSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Back face of a part."
+    },
+    "BottomSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Bottom face of a part."
+    },
+    "FrontSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Front face of a part (-Z direction)."
+    },
+    "LeftSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Left face of a part."
+    },
+    "RightSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Right face of a part (-X direction)."
+    },
+    "TopSurfaceInput": {
+      "Description": "Deprecated: Determines the kind of input for the Top face of a part (+Y direction)."
+    },
+    "LocalSimulationTouched": {
+      "Description": "Deprecated: This event is deprecated in favor of BasePart.Touched. Fires on the local client when another part comes in contact with this part."
+    },
+    "OutfitChanged": {
+      "Description": "Deprecated: This event is deprecated. Do not use it for new work. Fires when the part's appearance changes due to a Shirt."
+    },
+    "Touched": {
+      "Description": "Fires when a part touches another part as a result of physical movement."
+    },
+    "TouchEnded": {
+      "Description": "Fires when a part stops touching another part as a result of physical movement."
+    }
+  },
+  "Humanoid": {
+    "ApplyDescriptionFinished": {
+      "Description": "Fires when a HumanoidDescription has finished being applied to the Humanoid."
+    },
+    "CustomStatusAdded": {
+      "Description": "Deprecated: This item is deprecated, as it was a part of the unfinished RbxStatus library which would have allowed you to add conditions to a Humanoid. Do not use it for new work. Fired when a status is added to the Humanoid."
+    },
+    "CustomStatusRemoved": {
+      "Description": "Deprecated: This item is deprecated, as it was a part of the unfinished RbxStatus library which would have allowed you to add conditions to a Humanoid. Do not use it for new work. Fired when a status is removed from the Humanoid."
+    },
+    "Died": {
+      "Description": "Fires when the Humanoid dies."
+    },
+    "HealthChanged": {
+      "Description": "Fires when the Humanoid.Health changes (or when the Humanoid.MaxHealth is set)."
+    },
+    "MoveToFinished": {
+      "Description": "Fires when the Humanoid finishes walking to a goal declared by Humanoid:MoveTo()."
+    },
+    "Seated": {
+      "Description": "Fired when a Humanoid either sits in a Seat or VehicleSeat or gets up."
+    },
+    "StateChanged": {
+      "Description": "Fires when the state of the Humanoid is changed."
+    },
+    "StateEnabledChanged": {
+      "Description": "Fires when Humanoid:SetStateEnabled() is called on the Humanoid."
+    },
+    "StatusAdded": {
+      "Description": "Deprecated: This item is deprecated, as it was a part of the unfinished RbxStatus library which would have allowed you to add conditions to a Humanoid. Do not use it for new work. Fired when a status is added to the Humanoid."
+    },
+    "StatusRemoved": {
+      "Description": "Deprecated: This item is deprecated, as it was a part of the unfinished RbxStatus library which would have allowed you to add conditions to a Humanoid. Do not use it for new work. Fired when a status is removed from the Humanoid."
+    },
+    "Touched": {
+      "Description": "Fires when one of the humanoid's limbs come in contact with another BasePart."
+    }
+  },
+  "CustomEventReceiver": {
+    "EventDisconnected": {
+      "Description": "Fires when the receiver is attached to a different CustomEvent instance when the CustomEventReceiver.Source property is changed."
+    },
+    "SourceValueChanged": {
+      "Description": "Fires when the value of the CustomEvent's source is changed, passing the CustomEvent's new value."
+    }
+  },
+  "DebugSettings": {
+    "PlayerCount": {
+      "Description": "The number of players currently in the active game-instance."
+    }
+  },
+  "TextChatCommand": {
+    "Triggered": {
+      "Description": "An event that developers can bind to execute commands."
+    }
+  },
+  "VideoPlayer": {
+    "IsLoaded": {
+      "Description": "Indicates when the VideoContent has loaded and is ready to play."
+    },
+    "PlayFailed": {
+      "Description": "Fires when the VideoPlayer fails to load or play its VideoContent."
+    },
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the VideoPlayer via a Wire."
+    }
+  },
+  "Chat": {
+    "Chatted": {
+      "Description": "Fires when Chat:Chat() is called."
+    }
+  },
+  "DataModel": {
+    "AllowedGearTypeChanged": {
+      "Description": "Deprecated: This item is deprecated . Do not use it for new work. Fires when SetGearSettings is called with a different value for allowedGenres."
+    },
+    "ItemChanged": {
+      "Description": "Deprecated: This function has been superseded by Object.Changed, which should be used in new work instead. Fires when a property of any object in the DataModel is changed."
+    },
+    "Loaded": {
+      "Description": "Fires on the client when the game finishes loading for the first time."
+    }
+  },
+  "ImageLabel": {
+    "IsLoaded": {
+      "Description": "Indicates whether the image has finished loading from Roblox."
+    }
+  },
+  "Workspace": {
+    "PlayerCharacterDestroyBehavior": {
+      "Description": "Controls whether the engine automatically calls Destroy() on a player's character when it is replaced and on the Player object when the player leaves."
+    },
+    "PlayerScriptsUseInputActionSystem": {
+      "Description": "Controls whether the built-in player scripts are updated to use the Input Action System."
+    },
+    "PlayerScriptsUseInputActionSystemAlias": {
+      "Description": ""
+    },
+    "TouchesUseCollisionGroups": {
+      "Description": "Determines whether parts in different groups set to not collide will ignore collisions and touch events."
+    },
+    "PersistentLoaded": {
+      "Description": "Fires when persistent models have been sent to the specified player."
+    }
+  },
+  "AudioDeviceOutput": {
+    "Player": {
+      "Description": "A Player who is intended to hear the connected audio streams."
+    },
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioDeviceOutput via a Wire."
+    }
+  },
+  "AudioStreamWriter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioStreamWriter via a Wire."
+    }
+  },
+  "StarterGui": {
+    "ProcessUserInput": {
+      "Description": "Allows this service to process input like PlayerGui and CoreGui do."
+    }
+  },
+  "Vector3Value": {
+    "Changed": {
+      "Description": "Fired whenever Vector3Value.Value is changed."
+    }
+  },
+  "HumanoidDescription": {
+    "EmotesChanged": {
+      "Description": "Fires when emotes are added, removed or set on this description."
+    },
+    "EquippedEmotesChanged": {
+      "Description": "Fires when the equipped emotes are set on this description."
+    }
+  },
+  "AudioLimiter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioLimiter via a Wire."
+    }
+  },
+  "IntValue": {
+    "Changed": {
+      "Description": "Fires whenever the IntValue.Value is changed."
+    }
+  },
+  "AudioChannelMixer": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioChannelMixer via a Wire."
+    }
+  },
+  "AudioCompressor": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioCompressor via a Wire."
+    }
+  },
+  "NumberValue": {
+    "Changed": {
+      "Description": "Fires whenever the NumberValue.Value is changed."
+    }
+  },
+  "RemoteEvent": {
+    "OnClientEvent": {
+      "Description": "Fires from a LocalScript when either FireClient() or FireAllClients() is called on the same RemoteEvent instance from a Script."
+    },
+    "OnServerEvent": {
+      "Description": "Fires from a Script when FireServer() is called on the same RemoteEvent instance from a LocalScript."
+    }
+  },
+  "Tool": {
+    "Activated": {
+      "Description": "Fires when the player clicks while the tool is equipped."
+    },
+    "Deactivated": {
+      "Description": "Fires when the player releases their click while the tool is equipped and activated."
+    },
+    "Equipped": {
+      "Description": "Fires when the tool is equipped."
+    },
+    "Unequipped": {
+      "Description": "Fires when the tool is unequipped."
+    }
+  },
+  "SkateboardPlatform": {
+    "Equipped": {
+      "Description": "Fired when the skateboard is equipped."
+    },
+    "MoveStateChanged": {
+      "Description": "Fired when the SkateboardPlatform's SkateboardPlatform.ControllingHumanoid changes the force being used on the SkateboardPlatform."
+    },
+    "Unequipped": {
+      "Description": "Fired whenever the skateboard is unequipped."
+    }
+  },
+  "StyleBase": {
+    "StyleRulesChanged": {
+      "Description": "Fires when one or more StyleRules is explicitly changed on the connected StyleSheet or StyleRule."
+    }
+  },
+  "Lighting": {
+    "LightingChanged": {
+      "Description": "This event fires when a Lighting property is changed or a Sky is added or removed from Lighting."
+    }
+  },
+  "CustomEvent": {
+    "ReceiverDisconnected": {
+      "Description": "Fires when a receiver is disconnected from the CustomEvent."
+    }
+  },
+  "Studio": {
+    "ThemeChanged": {
+      "Description": "Event called when Studio's theme changes."
+    }
+  },
+  "CollectionService": {
+    "ItemAdded": {
+      "Description": "Deprecated: This item has been superseded by a CollectionService tagging method. There is currently no means of checking when a tag is added. Fires when a Configuration, CustomEvent, CustomEventReceiver, Dialog, or VehicleSeat is added to the DataModel."
+    },
+    "ItemRemoved": {
+      "Description": "Deprecated: This item has been superseded by a CollectionService tagging method. There is currently no means of checking when a tag is removed. Fires when a Configuration, CustomEvent, CustomEventReceiver, Dialog, or VehicleSeat is removed from the DataModel."
+    },
+    "TagAdded": {
+      "Description": "Fires when a tag is added to an instance and the added tag is the only occurrence of that tag in the place."
+    },
+    "TagRemoved": {
+      "Description": "Fires when a tag is removed from an instance and the removed tag is no longer used anywhere in the place."
+    }
+  },
+  "AudioListener": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioListener via a Wire."
+    }
+  },
+  "StringValue": {
+    "Changed": {
+      "Description": "Fires whenever StringValue.Value is changed."
+    }
+  },
+  "ProximityPrompt": {
+    "PromptButtonHoldBegan": {
+      "Description": "Triggered when a player begins holding down the key/button connected to a prompt with a non-zero ProximityPrompt.HoldDuration."
+    },
+    "PromptButtonHoldEnded": {
+      "Description": "Triggers when the player ends holding down the button on a prompt with a non-zero ProximityPrompt.HoldDuration."
+    },
+    "Triggered": {
+      "Description": "Triggered when the prompt key/button is pressed, or after a specified amount of time holding the button, if ProximityPrompt.HoldDuration is used."
+    },
+    "TriggerEnded": {
+      "Description": "Triggers when key/button is released, for longer events where the user is required to hold down the button."
+    }
+  },
+  "AudioRecorder": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioRecorder via a Wire."
+    }
+  },
+  "ClickDetector": {
+    "MouseClick": {
+      "Description": "Fires when a player interacts with the parent of a ClickDetector or DragDetector."
+    },
+    "MouseHoverEnter": {
+      "Description": "Fires when the parent of a ClickDetector or DragDetector is hovered over by a player."
+    },
+    "MouseHoverLeave": {
+      "Description": "Fires when a player's cursor hovers off the parent of a ClickDetector or DragDetector."
+    }
+  },
+  "VRService": {
+    "TouchpadModeChanged": {
+      "Description": "Fires if the VRTouchpadMode of a VRTouchpad is changed."
+    },
+    "UserCFrameChanged": {
+      "Description": "Fires when a UserCFrame is changed."
+    }
+  },
+  "Color3Value": {
+    "Changed": {
+      "Description": "Fired whenever the Color3Value.Value is changed."
+    }
+  },
+  "IntConstrainedValue": {
+    "Changed": {
+      "Description": "Fired whenever the Value of the IntConstrainedValue is changed."
+    }
+  },
+  "Player": {
+    "CharacterAdded": {
+      "Description": "Fires when a player's character spawns or respawns."
+    },
+    "CharacterAppearanceLoaded": {
+      "Description": "Fires when the full appearance of a Character has been inserted."
+    },
+    "Chatted": {
+      "Description": "Fires when a player chats in experience using Roblox's provided chat bar."
+    }
+  },
+  "ProximityPromptService": {
+    "PromptButtonHoldBegan": {
+      "Description": "Triggers when the player begins holding down the KeyboardKeyCode key/button on a prompt with a non-zero HoldDuration."
+    },
+    "PromptButtonHoldEnded": {
+      "Description": "Triggers when the player stops holding down the KeyboardKeyCode key/button on a prompt with a non-zero HoldDuration."
+    },
+    "PromptTriggered": {
+      "Description": "Triggers when the user interacts with this prompt."
+    },
+    "PromptTriggerEnded": {
+      "Description": "Triggers when the player stops holding down the KeyboardKeyCode key/button while triggering a prompt."
+    }
+  },
+  "ServiceProvider": {
+    "ServiceAdded": {
+      "Description": "Fired when a service is created."
+    }
+  },
+  "AnimationTrack": {
+    "Ended": {
+      "Description": "Fires when the AnimationTrack is completely done moving anything in the world."
+    },
+    "Stopped": {
+      "Description": "Fires when the AnimationTrack finishes playing. The AnimationTrack might still animate the subject while the animation \"fades out\". To catch when the AnimationTrack is completely done moving anything in the world, use the AnimationTrack.Ended event."
+    }
+  },
+  "RunService": {
+    "Heartbeat": {
+      "Description": "Fires every frame, after the physics simulation has completed."
+    },
+    "RenderStepped": {
+      "Description": "Fires every frame, prior to the frame being rendered."
+    },
+    "Stepped": {
+      "Description": "Fires every frame, prior to the physics simulation."
+    }
+  },
+  "Instance": {
+    "AncestryChanged": {
+      "Description": "Fires when the Instance.Parent property of this object or one of its ancestors is changed."
+    },
+    "AttributeChanged": {
+      "Description": "Fires whenever an attribute is changed on the Instance."
+    },
+    "ChildAdded": {
+      "Description": "Fires after an object is parented to this Instance."
+    },
+    "ChildRemoved": {
+      "Description": "Fires after a child is removed from this Instance."
+    },
+    "DescendantAdded": {
+      "Description": "Fires after a descendant is added to the Instance."
+    },
+    "DescendantRemoving": {
+      "Description": "Fires immediately before a descendant of the Instance is removed."
+    },
+    "Destroying": {
+      "Description": "Fires immediately before (or is deferred until after) the instance is destroyed via Instance:Destroy()."
+    },
+    "StyledPropertiesChanged": {
+      "Description": "Fires whenever any style property is changed on the instance, including when a property is set to nil."
+    }
+  },
+  "AudioEcho": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioEcho via a Wire."
+    }
+  },
+  "BuoyancySensor": {
+    "TouchingSurface": {
+      "Description": "True when any position on the BasePart is touching Terrain water."
+    }
+  },
+  "PluginMouse": {
+    "DragEnter": {
+      "Description": "Fired when Instances are being selected while the mouse is dragging."
+    }
+  },
+  "ArcHandles": {
+    "MouseButton1Down": {
+      "Description": "Fired when the left mouse button goes down on one of the GUI handles."
+    },
+    "MouseButton1Up": {
+      "Description": "Fired when the left mouse button is released on one of the GUI handles."
+    },
+    "MouseDrag": {
+      "Description": "Fired when the mouse moves while the MouseButton1Down event has fired, but the left mouse button has not been released yet."
+    },
+    "MouseEnter": {
+      "Description": "Fired when a mouse \"enters\" the GUI handle."
+    },
+    "MouseLeave": {
+      "Description": "Fired when the mouse leaves the GUI handle."
+    }
+  },
+  "AudioFlanger": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioFlanger via a Wire."
+    }
+  },
+  "GuiService": {
+    "TouchControlsEnabled": {
+      "Description": "Used to enable and disable touch controls and touch control display UI. Defaults to true."
+    },
+    "MenuClosed": {
+      "Description": "Fires when the user closes the Roblox CoreGui escape menu."
+    },
+    "MenuOpened": {
+      "Description": "Fires when the user opens the Roblox CoreGui escape menu."
+    }
+  },
+  "AudioPitchShifter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioPitchShifter via a Wire."
+    }
+  },
+  "AudioReverb": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioReverb via a Wire."
+    }
+  },
+  "AudioAnalyzer": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioAnalyzer via a Wire."
+    }
+  },
+  "Selection": {
+    "SelectionChanged": {
+      "Description": "Fires when the Instances selected in Roblox Studio changes."
+    }
+  },
+  "AudioTextToSpeech": {
+    "IsLoaded": {
+      "Description": "Denotes whether the AudioTextToSpeech object is loaded, buffered, and ready to play."
+    },
+    "Ended": {
+      "Description": "Fires when the AudioTextToSpeech object has completed playback and paused."
+    },
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioTextToSpeech via a Wire."
+    }
+  },
+  "GuiObject": {
+    "DragStopped": {
+      "Description": "Deprecated: This property is deprecated. Use UIDragDetector instead, as it supports more input types and can be better customized. Fired when a player stops dragging the object."
+    },
+    "InputBegan": {
+      "Description": "Fired when a user begins interacting via a Human-Computer Interface device (Mouse button down, touch begin, keyboard button down, etc)."
+    },
+    "InputChanged": {
+      "Description": "Fired when a user changes how they're interacting via a Human-Computer Interface device (Mouse button down, touch begin, keyboard button down, etc)."
+    },
+    "InputEnded": {
+      "Description": "Fired when a user stops interacting via a Human-Computer Interface device (Mouse button down, touch begin, keyboard button down, etc)."
+    },
+    "MouseEnter": {
+      "Description": "Fires when a user moves their mouse into a GUI element."
+    },
+    "MouseLeave": {
+      "Description": "Fires when a user moves their mouse out of a GUI element."
+    },
+    "MouseMoved": {
+      "Description": "Fires whenever a user moves their mouse while it is inside a GUI element."
+    },
+    "MouseWheelBackward": {
+      "Description": "Fires when a user scrolls their mouse wheel back when the mouse is over a GUI element."
+    },
+    "MouseWheelForward": {
+      "Description": "Fires when a user scrolls their mouse wheel forward when the mouse is over a GUI element."
+    },
+    "SelectionGained": {
+      "Description": "Fired when the GuiObject is being focused on with the Gamepad selector."
+    },
+    "SelectionLost": {
+      "Description": "Fired when the Gamepad selector stops focusing on the GuiObject."
+    },
+    "TouchLongPress": {
+      "Description": "Fires when the player starts, continues and stops long-pressing the UI element."
+    },
+    "TouchPan": {
+      "Description": "Fires when the player moves their finger on the UI element."
+    },
+    "TouchPinch": {
+      "Description": "Fires when the player performs a pinch or pull gesture using two fingers on the UI element."
+    },
+    "TouchRotate": {
+      "Description": "Fires when the player performs a rotation gesture using two fingers on the UI element."
+    },
+    "TouchSwipe": {
+      "Description": "Fires when the player performs a swipe gesture on the UI element."
+    },
+    "TouchTap": {
+      "Description": "Fires when the player performs a tap gesture on the UI element."
+    }
+  },
+  "GuiBase2d": {
+    "SelectionChanged": {
+      "Description": "Fires when the gamepad selection moves to, leaves, or changes within the connected GuiBase2d or any descendant GuiObjects."
+    }
+  },
+  "AudioDeviceInput": {
+    "Player": {
+      "Description": "Determines whose device is producing sound."
+    },
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioDeviceInput via a Wire."
+    }
+  },
+  "UserInputService": {
+    "MouseBehavior": {
+      "Description": "Determines whether the user's mouse can be moved freely or is locked."
+    },
+    "MouseDeltaSensitivity": {
+      "Description": "Scales the delta (change) output of the user's Mouse."
+    },
+    "MouseEnabled": {
+      "Description": "Describes whether the user's device has a mouse available."
+    },
+    "MouseIcon": {
+      "Description": "The content ID of the image for the user's mouse icon."
+    },
+    "MouseIconContent": {
+      "Description": "The content ID of the image for the user's mouse icon. Only supports asset URIs."
+    },
+    "MouseIconEnabled": {
+      "Description": "Determines whether the mouse icon is visible."
+    },
+    "PreferredInput": {
+      "Description": "Queries the primary input type a player is using, based on anticipated user behavior."
+    },
+    "TouchEnabled": {
+      "Description": "Describes whether the user's device has a touch screen available."
+    },
+    "TouchScreenEnabled": {
+      "Description": "Describes whether the user's device has a touch screen, reflecting the device's true hardware capability."
+    },
+    "DeviceAccelerationChanged": {
+      "Description": "Fires when a user moves a device that has an accelerometer."
+    },
+    "DeviceGravityChanged": {
+      "Description": "Fires when the force of gravity changes on a device that has an enabled accelerometer."
+    },
+    "DeviceRotationChanged": {
+      "Description": "Fires when a user rotates a device that has a gyroscope."
+    },
+    "GamepadDisconnected": {
+      "Description": "Fires when a gamepad is disconnected from the client."
+    },
+    "InputBegan": {
+      "Description": "Fires when a user begins interacting with an input device such as a mouse or gamepad."
+    },
+    "InputChanged": {
+      "Description": "Fires when a user changes how they're interacting with an input device such as a mouse or gamepad."
+    },
+    "InputEnded": {
+      "Description": "Fires when a user stops interacting with an input device such as a mouse or gamepad."
+    },
+    "LastInputTypeChanged": {
+      "Description": "Fires whenever the client's UserInputType is changed."
+    },
+    "TextBoxFocused": {
+      "Description": "Fires when the client focuses on a TextBox."
+    },
+    "TextBoxFocusReleased": {
+      "Description": "Fires when the client loses focus on a TextBox."
+    },
+    "TouchDrag": {
+      "Description": "Fires when the user drags on the screen of a TouchEnabled device."
+    },
+    "TouchEnded": {
+      "Description": "Fires when a user releases their finger from the screen of a TouchEnabled device."
+    },
+    "TouchLongPress": {
+      "Description": "Fires when a user holds at least one finger for a short amount of time on the screen of a TouchEnabled device."
+    },
+    "TouchMoved": {
+      "Description": "Fires when a user moves their finger on the screen of a TouchEnabled device."
+    },
+    "TouchPan": {
+      "Description": "Fires when the user drags at least one finger on the screen of a TouchEnabled device."
+    },
+    "TouchPinch": {
+      "Description": "Fires when a user performs a pinch gesture on the screen of a TouchEnabled device."
+    },
+    "TouchRotate": {
+      "Description": "Fires when a user rotates two fingers on the screen of a TouchEnabled device."
+    },
+    "TouchStarted": {
+      "Description": "Fires when a user places their finger on the screen of a TouchEnabled device."
+    },
+    "TouchSwipe": {
+      "Description": "Fires on a TouchEnabled device when a user places their finger(s) down on the screen, pans across the screen, and lifts their finger(s) off with a certain speed of movement."
+    },
+    "TouchTap": {
+      "Description": "Fires when a user taps their finger on the screen of a TouchEnabled device."
+    },
+    "TouchTapInWorld": {
+      "Description": "Fires when a user taps their finger on the screen of a TouchEnabled device and the tap location is in the 3D world."
+    },
+    "UserCFrameChanged": {
+      "Description": "Deprecated: Use VRService.UserCFrameChanged instead. Fires when the CFrame of a specified Virtual Reality device changes."
+    },
+    "WindowFocused": {
+      "Description": "Fires when the window of the Roblox client gains focus on the user's screen."
+    },
+    "WindowFocusReleased": {
+      "Description": "Fires when the window of the Roblox client loses focus on the user's screen."
+    }
+  },
+  "AudioFilter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioFilter via a Wire."
+    }
+  },
+  "BrickColorValue": {
+    "Changed": {
+      "Description": "Fired whenever the BrickColorValue.Value of the BrickColorValue is changed."
+    }
+  },
+  "ObjectValue": {
+    "Changed": {
+      "Description": "Fires whenever the ObjectValue.Value is changed."
+    }
+  },
+  "AudioSpeechToText": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioSpeechToText via a Wire."
+    }
+  },
+  "GuiButton": {
+    "Activated": {
+      "Description": "Fires when the button is activated."
+    },
+    "MouseButton1Click": {
+      "Description": "Fires when the user's mouse fully left clicks the GuiButton."
+    },
+    "MouseButton1Down": {
+      "Description": "Fires when the user presses their left mouse button down on the GuiButton."
+    },
+    "MouseButton1Up": {
+      "Description": "Fires when the user releases their left mouse button off of the GuiButton."
+    },
+    "MouseButton2Click": {
+      "Description": "Fires when the user's mouse fully right clicks the GuiButton."
+    },
+    "MouseButton2Down": {
+      "Description": "Fires when the user presses their right mouse button down on the GuiButton."
+    },
+    "MouseButton2Up": {
+      "Description": "Fires when the user releases their right mouse button off of the GuiButton."
+    },
+    "SecondaryActivated": {
+      "Description": "Fires when the button's \"secondary\" input is activated."
+    }
+  },
+  "AudioEqualizer": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioEqualizer via a Wire."
+    }
+  },
+  "Path2D": {
+    "Closed": {
+      "Description": "Connects the first and last control points when enabled."
+    },
+    "ControlPointChanged": {
+      "Description": "Fires any time control points change."
+    }
+  },
+  "TextBox": {
+    "ShowNativeInput": {
+      "Description": "If set to true, input native to the platform is used instead of Roblox's built-in keyboard."
+    },
+    "Focused": {
+      "Description": "Fires when the TextBox gains focus."
+    },
+    "FocusLost": {
+      "Description": "Fires when the TextBox loses its focus."
+    }
+  },
+  "AudioChannelSplitter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioChannelSplitter via a Wire."
+    }
+  },
+  "MarketplaceService": {
+    "PromptBulkPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for bulk avatar items is closed."
+    },
+    "PromptBundlePurchaseFinished": {
+      "Description": "Fires when a bundle purchase prompt closes."
+    },
+    "PromptGamePassPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for a pass is closed."
+    },
+    "PromptPremiumPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for Roblox Premium is closed."
+    },
+    "PromptProductPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for a developer product is closed. Do not use this event to process purchases."
+    },
+    "PromptPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for an affiliate gear sale or other asset is closed. Does not fire for developer product or pass prompts."
+    },
+    "PromptRobloxSubscriptionPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for Roblox Plus is closed."
+    },
+    "PromptSubscriptionPurchaseFinished": {
+      "Description": "Fires when a purchase prompt for a subscription is closed."
+    }
+  },
+  "Mouse": {
+    "Hit": {
+      "Description": "The CFrame of the mouse's position in 3D space."
+    },
+    "Button1Down": {
+      "Description": "Fires when the left mouse button is pressed."
+    },
+    "Button1Up": {
+      "Description": "Fires when the left mouse button is released."
+    },
+    "Button2Down": {
+      "Description": "Fires when the right mouse button is pressed."
+    },
+    "Button2Up": {
+      "Description": "Fired when the right mouse button is released."
+    }
+  },
+  "Motor6D": {
+    "ChildName": {
+      "Description": "Read-only name of the joint's child part, mirroring the Name of Part1."
+    }
+  },
+  "TweenBase": {
+    "Completed": {
+      "Description": "Fires when the tween finishes playing or when stopped with TweenBase:Cancel()."
+    }
+  },
+  "Team": {
+    "PlayerAdded": {
+      "Description": "Fires whenever a Player is assigned to the Team. A player is considered assigned if their Player.Team property is equal to the Team and Player.Neutral is false."
+    },
+    "PlayerRemoved": {
+      "Description": "Fires whenever a Player is removed from a Team. This can be due to the Player leaving the game, Player.Neutral being set to true or the Player joining a different team."
+    }
+  },
+  "Handles": {
+    "MouseButton1Down": {
+      "Description": "Fired when the left mouse button goes down on one of the GUI handles."
+    },
+    "MouseButton1Up": {
+      "Description": "Fired when the left mouse button is released on one of the GUI handles."
+    },
+    "MouseDrag": {
+      "Description": "Fired when the mouse moves while the MouseButton1Down event has fired, but the left mouse button has not been released yet."
+    },
+    "MouseEnter": {
+      "Description": "Fired when a mouse \"enters\" the GUI handle."
+    },
+    "MouseLeave": {
+      "Description": "Fired when the mouse leaves the GUI handle."
+    }
+  },
+  "BillboardGui": {
+    "PlayerToHideFrom": {
+      "Description": "Used by scripts to hide the BillboardGui from a specific player."
+    }
+  },
+  "ContextActionService": {
+    "LocalToolEquipped": {
+      "Description": "Fires when the current player equips a Tool."
+    },
+    "LocalToolUnequipped": {
+      "Description": "Fires when the current player unequips a Tool."
+    }
+  },
+  "AudioTremolo": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioTremolo via a Wire."
+    }
+  },
+  "InputAction": {
+    "Pressed": {
+      "Description": "Fires only when the InputAction.Type is set to Bool on a state transition from false to true."
+    },
+    "Released": {
+      "Description": "Fires only when the InputAction.Type is set to Bool on a state transition from true to false."
+    },
+    "StateChanged": {
+      "Description": "Fires for all InputActionType types whenever the state changes, except if the state attempts to transition to the same state."
+    }
+  },
+  "Sound": {
+    "IsLoaded": {
+      "Description": "This property is true when the Sound has loaded from Roblox servers and is ready to play."
+    },
+    "Ended": {
+      "Description": "Fires when the Sound has completed playback and stopped."
+    },
+    "Loaded": {
+      "Description": "Fires when the Sound is loaded."
+    },
+    "Stopped": {
+      "Description": "Fires when the Sound is stopped through using Stop()."
+    }
+  },
+  "AudioPlayer": {
+    "Ended": {
+      "Description": "Fires when the AudioPlayer has completed playback and stopped."
+    },
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioPlayer via a Wire."
+    }
+  },
+  "FaceControls": {
+    "LeftEyeClosed": {
+      "Description": "Closes the left eyelid. This is a required pose for avatars."
+    },
+    "RightEyeClosed": {
+      "Description": "Closes the right eyelid. This is a required pose for avatars."
+    }
+  },
+  "AudioEmitter": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioEmitter via a Wire."
+    }
+  },
+  "DoubleConstrainedValue": {
+    "Changed": {
+      "Description": "Fired whenever the DoubleConstrainedValue.Value of the DoubleConstrainedValue is changed."
+    }
+  },
+  "TeleportService": {
+    "TeleportInitFailed": {
+      "Description": "Fires when a teleport fails to start, leaving the player in their current server."
+    }
+  },
+  "AudioChorus": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the AudioChorus via a Wire."
+    }
+  },
+  "VideoDisplay": {
+    "WiringChanged": {
+      "Description": "Fires when another instance is connected to or disconnected from the VideoDisplay via a Wire."
+    }
+  },
+  "HapticEffect": {
+    "Ended": {
+      "Description": "Fires when the HapticEffect has completed playback and stopped."
+    }
+  },
+  "Explosion": {
+    "Hit": {
+      "Description": "Fires when the Explosion hits a BasePart within its Explosion.BlastRadius. Returns the part hit along with the distance of the part from Explosion.Position."
+    }
+  },
+  "RayValue": {
+    "Changed": {
+      "Description": "Fired when RayValue.Value is changed."
+    }
+  },
+  "Players": {
+    "PlayerAdded": {
+      "Description": "Fires when a player enters the experience."
+    },
+    "PlayerMembershipChanged": {
+      "Description": "Fires when the experience server recognizes that a player's membership has changed."
+    },
+    "PlayerRemoving": {
+      "Description": "Fires when a player is about to leave the experience."
+    },
+    "UserSubscriptionStatusChanged": {
+      "Description": "Fires when the experience server recognizes that the user's status for a certain subscription has changed."
+    }
+  },
+  "BoolValue": {
+    "Changed": {
+      "Description": "Fires whenever the BoolValue.Value is changed."
+    }
+  },
+  "VideoFrame": {
+    "IsLoaded": {
+      "Description": "Indicates when the VideoFrame.Video has loaded from Roblox servers and is ready to play."
+    },
+    "Ended": {
+      "Description": "Fires when the VideoFrame.Video has completed playback and stopped."
+    },
+    "Loaded": {
+      "Description": "Fires when the VideoFrame.Video is loaded."
+    }
+  },
+  "UIPageLayout": {
+    "TouchInputEnabled": {
+      "Description": "Controls touch scrolling, in case this is a non-interactive layout. Defaults to true."
+    },
+    "PageEnter": {
+      "Description": "Fires when a page comes into view, and is going to be rendered."
+    },
+    "PageLeave": {
+      "Description": "Fires when a page leaves view, and will not be rendered."
+    },
+    "Stopped": {
+      "Description": "Fires when an animation to UIPageLayout.CurrentPage is completed without being canceled, and the view stops scrolling."
+    }
+  }
+}

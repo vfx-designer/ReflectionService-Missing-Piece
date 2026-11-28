@@ -1,0 +1,20 @@
+{
+  "name": "version-d0e8cfcd943d4ae2-robloxstudio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
+  },
+  "dependencies": {
+    "undici-types": "^8.9.0"
+  }
+}
